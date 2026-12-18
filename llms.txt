@@ -1,0 +1,16 @@
+# emdecob
+> emdecob (agilidad corporativa BPS) es una empresa de Armenia, Quindío (Colombia) que ofrece Contact Center Multicanal, Gestión Integral de Cobro (que incluye la gestión de cartera en propiedad horizontal), Servicios Jurídicos Integrales (con JURICOB, su plataforma propia de seguimiento judicial) y Transformación Digital y Analítica de Datos (EMDATA). Lema: operar con convicción, medir con honestidad.
+
+## Páginas principales
+- [Inicio](https://emdecob.com/): visión general y servicios.
+- [Servicios](https://emdecob.com/servicios/): Contact Center Multicanal, Gestión Integral de Cobro, Servicios Jurídicos Integrales, Transformación Digital y Analítica de Datos.
+- [EMDATA](https://emdecob.com/emdata/): tableros de inteligencia empresarial (Power BI) para ventas, logística, contabilidad, marketing y cartera.
+- [Nosotros](https://emdecob.com/nosotros/): manifiesto, identidad, método y equipo.
+- [Portafolio](https://emdecob.com/portafolio/): casos con resultados.
+- [Blog](https://emdecob.com/blog/): artículos sobre cobranza, datos y respaldo jurídico.
+- [Contacto](https://emdecob.com/contacto/): formulario comercial, solicitud de demo de JURICOB y talento.
+
+## Datos clave
+- Ubicación: Armenia, Quindío, Colombia. Cobertura: Colombia.
+- Servicios: Contact Center Multicanal, Gestión Integral de Cobro (con gestión de cartera en propiedad horizontal), Servicios Jurídicos Integrales (con JURICOB) y Transformación Digital y Analítica de Datos (EMDATA).
+- JURICOB: plataforma propia de seguimiento judicial (https://juricob.emdecob.com/).
